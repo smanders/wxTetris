@@ -1,10 +1,10 @@
 {
   "format_version": 1,
   "catalog": "smanders/wxTetris",
-  "pins_sha256": "52f006c0f1a9dc46f467ee0f05a524d8dd5c7f106a7aa6fcdfcaf4ed2299a2ec",
+  "pins_sha256": "2f6a246fa222ea94d6c0679cd78beb3626b90e47e08592975f55941ac082003f",
   "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
   "nodes": {
-    "wxTetris": {"repo": "github.com/smanders/wxTetris", "tag": "xpv1.3.3", "manifest_sha256": "5c432a07559cf8390c95eb6502daecbd9c35fc9238ed9697bbc596aa85f3d1fd", "origin": "catalog", "desc": "wxWidgets Tetris game", "license": "[MIT](https://github.com/smanders/wxTetris/blob/dev/LICENSE 'MIT License')", "web": "https://github.com/smanders/wxTetris", "xpdiff": "intro", "base": "v0"},
+    "wxTetris": {"repo": "github.com/smanders/wxTetris", "tag": "xpv1.3.4", "manifest_sha256": "97f43064341d8222018acdd9bea359eec7c088602655420b23d07aae015812a7", "origin": "catalog", "desc": "wxWidgets Tetris game", "license": "[MIT](https://github.com/smanders/wxTetris/blob/dev/LICENSE 'MIT License')", "web": "https://github.com/smanders/wxTetris", "xpdiff": "intro", "base": "v0"},
     "wxWidgets": {"repo": "github.com/externpro/wxWidgets", "tag": "xpv3.1.0.10", "manifest_sha256": "a23619d0f7a3284c1231967b13743e9be4d66f4ef110c0de8d949773efa927c0", "origin": "catalog", "desc": "Cross-Platform C++ GUI Library", "license": "[wxWindows](https://wxwidgets.org/about/licence/ 'essentially LGPL with an exception')", "web": "http://wxwidgets.org/", "upstream": "github.com/wxWidgets/wxWidgets", "xpdiff": "intro[msw], native[unix]", "base": "v3.1.0"},
     "OpenGL": {"repo": "github.com/externpro/OpenGL", "tag": "xpv1.0.2", "manifest_sha256": "d0afdad857c3ddbae76270a735154405bc92cbfe9e503fcd47831ffd5f8a7376", "origin": "catalog", "desc": "Finds the OpenGL and OpenGL Utility Library (GLU)", "license": "[SGI-OpenGL](https://spdx.org/licenses/SGI-OpenGL.html 'SGI OpenGL License')", "web": "https://cmake.org/cmake/help/latest/module/FindOpenGL.html", "xpdiff": "bin", "base": "v0"}
   },
